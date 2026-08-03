@@ -1,0 +1,148 @@
+/* Lavender Quiet: calm, high-legibility visual layer. */
+:root {
+  --quiet-bg: #fbf8ff;
+  --quiet-paper: #fffdfb;
+  --quiet-lavender: #eee7f7;
+  --quiet-lavender-strong: #d9c9eb;
+  --quiet-plum: #3f3155;
+  --quiet-plum-soft: #69577c;
+  --quiet-rose: #d89ba4;
+  --quiet-line: #ded4e8;
+  --quiet-shadow: 0 14px 34px rgba(76, 54, 100, .10);
+}
+
+body { background: var(--quiet-bg); color: var(--quiet-plum); }
+.brand { border: 0; padding: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.brand:focus-visible, .speak-button:focus-visible { outline: 4px solid var(--quiet-rose); outline-offset: 4px; border-radius: 14px; }
+.topbar { background: rgba(255, 253, 251, .96); border-bottom-color: var(--quiet-line); }
+.brand-mark { background: var(--quiet-lavender-strong); border-color: var(--quiet-line); }
+.brand strong, .dashboard-heading h1, .welcome h1, .senior-title h1 { color: var(--quiet-plum); }
+.brand span, .dashboard-heading p, .med-copy span, .schedule-row small, .camera-modal p { color: var(--quiet-plum-soft); }
+.helper-nav, .switch-button { border-color: var(--quiet-line); background: var(--quiet-paper); color: var(--quiet-plum); }
+.helper-nav:hover, .switch-button:hover { background: var(--quiet-lavender); }
+.avatar { background: var(--quiet-lavender-strong); color: var(--quiet-plum); }
+.chevron, .text-button { color: var(--quiet-plum-soft); }
+.primary { background: var(--quiet-plum); color: #fff; min-height: 52px; padding: 13px 20px; border-radius: 14px; font-size: 16px; }
+.primary:hover { background: #30243f; }
+.outline { border-color: var(--quiet-lavender-strong); color: var(--quiet-plum); background: var(--quiet-paper); min-height: 50px; padding: 12px 18px; border-radius: 14px; font-size: 15px; }
+.pavi-widget { background: var(--quiet-paper); border-color: var(--quiet-line); box-shadow: var(--quiet-shadow); }
+.pavi-button, .respond-button { background: var(--quiet-plum); box-shadow: 0 5px 0 #2b2038; }
+.pavi-button:hover, .respond-button:hover { background: #30243f; }
+.pavi-companion { background: var(--quiet-lavender); border-color: var(--quiet-lavender-strong); box-shadow: 0 8px 20px rgba(76, 54, 100, .13); }
+.pavi-companion { padding: 0; cursor: pointer; appearance: none; }
+.pavi-companion:focus-visible { outline: 4px solid var(--quiet-rose); outline-offset: 4px; }
+.speak-button { border: 0; min-height: 58px; padding: 13px 22px; border-radius: 16px; background: var(--quiet-plum); color: #fff; box-shadow: 0 5px 0 #2b2038; font: 700 17px 'DM Sans', sans-serif; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+.pavi-widget > div:nth-child(2) { flex: 1; min-width: 0; }
+.speak-button { margin-left: auto; flex: 0 0 auto; }
+.speak-button span { font-size: 25px; line-height: 1; }
+.speak-button:hover { background: #30243f; }
+.speak-button.listening { background: #a75d68; box-shadow: 0 5px 0 #824652; }
+.panel, .med-card { background: var(--quiet-paper); border-color: var(--quiet-line); box-shadow: var(--quiet-shadow); }
+.med-card { border-radius: 20px; padding: 22px; gap: 20px; }
+.pill-dot { width: 58px; height: 58px; border-radius: 17px; }
+.pill-dot.blue { background: #e4e0f0; color: #76628e; }
+.pill-dot.white { background: #f2edf6; color: #9587a2; }
+.pill-dot.brown { background: #f1e0e5; color: #a56b7a; }
+.med-copy strong { font-size: 19px; color: var(--quiet-plum); }
+.med-copy span { font-size: 15px; margin-top: 7px; }
+.status-done { color: #667d6f; font-size: 16px; }
+.status-done span { font-size: 14px; }
+.progress-pill { background: var(--quiet-lavender); color: var(--quiet-plum-soft); font-size: 14px; padding: 9px 14px; }
+.section-heading h2, .panel-heading h2 { color: var(--quiet-plum); font-size: 32px; }
+.emergency { color: #fff; font-size: 16px; min-height: 58px; padding: 13px 18px; border: 0; border-radius: 15px; background: #bf5d4d; box-shadow: 0 5px 0 #914235; font-weight: 800; }
+.emergency:hover { background: #ab4f42; }
+.emergency:focus-visible { outline: 4px solid #f1b7af; outline-offset: 4px; }
+.senior-page { max-width: 900px; padding-top: 48px; }
+.senior-title h1 { font-family: 'DM Sans', sans-serif; font-size: 48px; letter-spacing: -1px; }
+.senior-title .date-label { color: var(--quiet-plum-soft); }
+.senior-layout:has(.senior-memos) { max-width: 1160px; grid-template-columns: minmax(0, 1.25fr) minmax(360px, .75fr); padding-top: 36px; gap: 30px; }
+.senior-layout:has(.senior-memos) .pavi-widget { min-height: 130px; }
+.senior-layout:has(.senior-memos) .respond-button, .senior-layout:has(.senior-memos) .stop-button { border-radius: 16px; font-size: 18px; }
+.senior-memos { background: var(--quiet-lavender); border-color: var(--quiet-line); box-shadow: var(--quiet-shadow); }
+.senior-layout:has(.senior-memos) .senior-memo-content > strong { color: var(--quiet-plum); font-family: 'DM Sans', sans-serif; }
+.memo-play { background: var(--quiet-plum); min-height: 48px; font-size: 15px; border-radius: 13px; }
+.summary-card.green { background: #e9f1eb; color: #496553; }
+.summary-card.yellow { background: #f8eef2; color: #855665; }
+.summary-card.soft { background: var(--quiet-lavender); color: var(--quiet-plum-soft); }
+.summary-card { border-radius: 20px; padding: 24px; }
+.summary-card strong { font-size: 17px; }
+.summary-card small { font-size: 14px; }
+.online { color: #5f7869; background: #edf5ee; font-size: 14px; }
+.ai-panel { background: #f5effa; border-color: var(--quiet-line); }
+.voice-panel { background: #f4eef9; }
+.community-request-card { background: var(--quiet-lavender); border-color: var(--quiet-line); }
+.modal-backdrop, .helper-overlay { background: rgba(63, 49, 85, .72); }
+.camera-modal, .helper-modal { background: var(--quiet-paper); color: var(--quiet-plum); }
+.camera-modal h2, .helper-modal h1 { color: var(--quiet-plum); }
+.camera-modal p { font-size: 16px; line-height: 1.55; }
+.camera-frame { background: #514264; }
+.reference-med { background: var(--quiet-lavender); }
+.reference-med span { color: var(--quiet-plum-soft); font-size: 14px; }
+.medication-review-panel { margin-bottom: 24px; background: #f5effa; border: 2px solid var(--quiet-lavender-strong); }
+.medication-review-panel h2 { margin: 8px 0 10px; color: var(--quiet-plum); }
+.medication-review-panel p { font-size: 16px; line-height: 1.55; }
+.review-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.review-actions button { flex: 1; min-width: 220px; }
+.pavi-widget span { color: var(--quiet-plum-soft); }
+.trisha-memo-list > div { display: flex; justify-content: flex-end; }
+.trisha-memo-list .memo-play { width: 100%; }
+.senior-memos { flex-wrap: wrap; }
+.senior-memos .emergency { width: 100%; margin: 18px 0 0; }
+.helper-mic { font-family: 'DM Sans', sans-serif; font-size: 28px; font-weight: 700; letter-spacing: 0; }
+.helper-mic.active { font-size: 28px; }
+.submitted-pill-photo { display: flex; align-items: center; gap: 14px; margin: 16px 0; padding: 12px; border-radius: 16px; background: var(--quiet-paper); border: 1px solid var(--quiet-line); }
+.submitted-pill-photo img { width: 150px; height: 110px; object-fit: cover; border-radius: 12px; border: 2px solid var(--quiet-lavender-strong); }
+.submitted-pill-photo span { color: var(--quiet-plum-soft); font-size: 15px; font-weight: 700; }
+
+/* Hide secondary navigation labels on the senior view; the primary actions remain visible. */
+.senior-layout:has(.senior-memos) .topbar .helper-nav { display: none; }
+
+@media (max-width: 760px) {
+  .topbar { padding: 0 16px; }
+  .senior-layout:has(.senior-memos) { padding: 28px 16px 50px; }
+  .senior-title h1 { font-size: 38px; }
+  .section-heading h2, .panel-heading h2 { font-size: 27px; }
+  .med-card { padding: 18px; gap: 13px; }
+  .med-card .primary { min-height: 52px; padding: 12px 14px; font-size: 15px; }
+  .med-copy strong { font-size: 17px; }
+  .med-copy span { font-size: 14px; }
+  .review-actions { flex-direction: column; }
+  .review-actions button { width: 100%; }
+}
+
+/* Bingo logo palette: warm cream, cocoa, coral, mustard, sage, and teal. */
+:root {
+  --quiet-bg: #fffaf3;
+  --quiet-paper: #fffefb;
+  --quiet-lavender: #fcebdd;
+  --quiet-lavender-strong: #f4c7a5;
+  --quiet-plum: #5d4637;
+  --quiet-plum-soft: #7b675a;
+  --quiet-rose: #f47d65;
+  --quiet-line: #ead8c9;
+  --quiet-shadow: 0 14px 34px rgba(104, 75, 54, .11);
+}
+body { background: var(--quiet-bg); color: var(--quiet-plum); }
+.topbar { background: rgba(255, 254, 251, .97); border-bottom-color: var(--quiet-line); }
+.brand-mark { background: #fffefb; border-color: var(--quiet-lavender-strong); }
+.brand strong, .dashboard-heading h1, .welcome h1, .senior-title h1, .section-heading h2, .panel-heading h2 { color: var(--quiet-plum); }
+.brand span, .dashboard-heading p, .med-copy span, .schedule-row small, .camera-modal p { color: var(--quiet-plum-soft); }
+.helper-nav, .switch-button { border-color: var(--quiet-lavender-strong); background: var(--quiet-paper); color: var(--quiet-plum); }
+.helper-nav:hover, .switch-button:hover { background: var(--quiet-lavender); }
+.avatar { background: #e8efdf; color: #56705e; }
+.primary, .speak-button, .memo-play, .pavi-button, .respond-button { background: var(--quiet-plum); }
+.primary:hover, .speak-button:hover, .memo-play:hover { background: #49362b; }
+.pavi-widget, .panel, .med-card { background: var(--quiet-paper); border-color: var(--quiet-line); }
+.pavi-companion { background: #fff7ec; border-color: var(--quiet-lavender-strong); }
+.progress-pill { background: #e8efdf; color: #56705e; }
+.pill-dot.blue { background: #d9ece7; color: #5f9589; }
+.pill-dot.white { background: #fff0ca; color: #c18a39; }
+.pill-dot.brown { background: #f8ddd4; color: #bf725e; }
+.summary-card.green { background: #e8efdf; color: #56705e; }
+.summary-card.yellow { background: #fff0ca; color: #8c692d; }
+.summary-card.soft { background: #e6f0ed; color: #537b72; }
+.ai-panel, .voice-panel, .medication-review-panel { background: #fff2e8; border-color: var(--quiet-line); }
+.ai-spark { background: #f4c45e; color: #765326; }
+.online { background: #e8efdf; color: #56705e; }
+.emergency { background: #bf5d4d; box-shadow: 0 5px 0 #914235; }
+.emergency:hover { background: #ab4f42; }
